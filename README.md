@@ -28,8 +28,8 @@ Customer segmentation is a common business analytics task because it helps organ
 ### Source and access date
 Please replace the line below with your actual dataset source information:
 
-- **Source:** Customer segmentation dataset  
-- **Access date:** [add your actual access date here]
+- **Source:** Customer segmentation dataset https://www.kaggle.com/datasets/fahmidachowdhury/customer-segmentation-data-for-marketing-analysis 
+- **Access date:** April 19th, 2026
 
 ### Key variables
 The dataset contains customer-related variables used to perform segmentation analysis. These variables are used as inputs for exploratory analysis and clustering.
