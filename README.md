@@ -26,10 +26,8 @@ Customer segmentation is a common business analytics task because it helps organ
 - customer relationship management
 
 ### Source and access date
-Please replace the line below with your actual dataset source information:
-
-- **Source:** Customer segmentation dataset https://www.kaggle.com/datasets/fahmidachowdhury/customer-segmentation-data-for-marketing-analysis 
-- **Access date:** April 19th, 2026
+- **Source:** [Customer Segmentation Data for Marketing Analysis (Kaggle)](https://www.kaggle.com/datasets/fahmidachowdhury/customer-segmentation-data-for-marketing-analysis)
+- **Access date:** 19 April 2026
 
 ### Key variables
 The dataset contains customer-related variables used to perform segmentation analysis. These variables are used as inputs for exploratory analysis and clustering.
@@ -85,7 +83,6 @@ Potential uses include:
 
 ## 7. Repository Contents
 This repository includes:
-
 - `customer_segmentation_project.ipynb` — the main Jupyter Notebook containing the full analytical workflow
 - `customer_segmentation_data.csv` — the dataset used in the analysis
 - `requirements.txt` — required Python libraries
