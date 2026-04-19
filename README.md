@@ -29,7 +29,6 @@ This project uses the following Python libraries:
 ---
 
 # Important
-Replace:
-
+Student:
 ```md
 Isabelle Queen Druant 2582975
