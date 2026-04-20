@@ -11,6 +11,8 @@ Businesses often serve customers with different characteristics, preferences, an
 
 The intended user of this project is a business manager, marketing analyst, or beginner data analyst who wants a clear and practical example of customer segmentation using Python.
 
+The objective of this project is to segment customers into meaningful clusters/groups based on available demographic and behavioural indicators so that businesses can apply more suitable marketing decisions and CRM (customer relationship management) strategies to different customer groups, rather than treating all customers in the same way.
+
 ## 2. Dataset
 This project uses the file:
 
